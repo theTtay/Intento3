@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Intento3.Pages.PageNuevaMeta"
+             Title="PageNuevaMeta">
+    <ScrollView>
+    <VerticalStackLayout Spacing="15" Padding="20" VerticalOptions="CenterAndExpand">
+        <Label Text="Nombre de la Meta:" FontAttributes="Bold" FontSize="20" FontFamily="Cambria" />
+        <Entry x:Name="NombreEntry" Placeholder="Ej. graduarme" FontFamily="Cambria" FontSize="16"/>
+
+        <Label Text="Descripción:" FontAttributes="Bold" FontSize="20"  FontFamily="Cambria"/>
+        <Editor x:Name="DescripcionEditor" Placeholder="¡Danos detalles de tu meta!" FontFamily="Cambria" FontSize="16" AutoSize="TextChanges" HeightRequest="100" />
+
+        <Label Text="Imagen (opcional):" FontAttributes="Bold" FontSize="20" FontFamily="Cambria" />
+        <Button x:Name="OnSelectImageClicked" Text="Seleccionar Imagen" FontAttributes="Italic" FontSize="16"  FontFamily="Cambria" Clicked="OnSelectImageClicked_Clicked" BackgroundColor="Purple" />
+
+        <Image x:Name="SelectedImage" HeightRequest="90" Aspect="AspectFit" IsVisible="False" />
+        <Label Text="______________________________________"
+               FontSize="Subtitle"
+               HorizontalOptions="FillAndExpand"
+               TextColor="DarkSlateGray"></Label>
+        
+        <HorizontalStackLayout Spacing="10" HorizontalOptions="End">
+            <Button x:Name="OnAddGoalConfirmedClicked" Text="Agregar Meta" Clicked="OnAddGoalConfirmedClicked_Clicked" BackgroundColor="Green" TextColor="White" Margin="0,20,0,0" />
+            <Button x:Name="OnCancelClicked" Text="Cancelar" Clicked="OnCancelClicked_Clicked" BackgroundColor="red" WidthRequest="120"  Margin="0,20,0,0" TextColor="White" />
+        </HorizontalStackLayout>
+    </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

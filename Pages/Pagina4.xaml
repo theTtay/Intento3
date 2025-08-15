@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Intento3.Pages.Pagina4"
+             Title="Pagina4">
+    <VerticalStackLayout HorizontalOptions="Center" x:Name="MiPerfil">
+        <ScrollView>
+            
+            <VerticalStackLayout Spacing="20" HorizontalOptions="Center" Margin="0, 30, 0, 0">
+                
+                <Grid WidthRequest="150" HeightRequest="150" HorizontalOptions="Center">
+                    <Ellipse />
+                    <Image x:Name="ProfileImage"
+                       Source="perfilito.jpg" Aspect="AspectFill"
+                       WidthRequest="140"
+                       HeightRequest="140"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center"
+                       Margin="5">
+                        <Image.Clip>
+                            <EllipseGeometry RadiusX="70" RadiusY="70" Center="70,70" />
+                        </Image.Clip>
+                    </Image>
+                    <Button Text="📷"
+                        x:Name="EditImage"
+                        FontSize="20"
+                        CornerRadius="25"
+                        WidthRequest="50"
+                        HeightRequest="50"
+                        HorizontalOptions="End"
+                        VerticalOptions="End"
+                        Margin="0,0,-10,-10"
+                        BackgroundColor="Purple"
+                        TextColor="White"
+                        Clicked="EditImage_Clicked" />
+                </Grid>
+
+                <VerticalStackLayout HorizontalOptions="Center" Spacing="5" WidthRequest="250">
+                    <Entry x:Name="Username"
+                           Text="Usuario" 
+                           FontSize="25"
+                           FontAttributes="Bold"
+                           TextColor="Black"
+                           HorizontalTextAlignment="Center"
+                           IsEnabled="False"
+                           WidthRequest="150"></Entry>
+
+                    <Button Text="✏️"
+                        x:Name="EditUsername"
+                        FontSize="16"
+                        CornerRadius="20"
+                        WidthRequest="58"
+                        HeightRequest="45"
+                        HorizontalOptions="End"
+                        VerticalOptions="Center"
+                        Margin="0,-26,30,0"
+                        BackgroundColor="MediumPurple"
+                        TextColor="White"
+                        Clicked="EditUsername_Clicked" />
+                </VerticalStackLayout>
+
+
+                <StackLayout HorizontalOptions="Center" Spacing="5" WidthRequest="250">
+                    <Entry x:Name="Descripcion"
+                        Text="Agrega aquí tu descripción"
+                        FontSize="20"
+                        TextColor="Black"
+                        HorizontalTextAlignment="Center"
+                        IsEnabled="False"
+                        WidthRequest="220"/>
+
+                    <Button Text="✏️"
+                        x:Name="EditDescripcion"
+                        FontSize="16"
+                        CornerRadius="20"
+                        WidthRequest="58"
+                        HeightRequest="45"
+                        HorizontalOptions="End"
+                        Margin="0,-16,5,0"
+                        BackgroundColor="MediumPurple"
+                        TextColor="White"
+                        Clicked="EditDescripcion_Clicked" />                
+                
+                </StackLayout>
+
+            </VerticalStackLayout>
+        </ScrollView>
+    </VerticalStackLayout>
+</ContentPage>

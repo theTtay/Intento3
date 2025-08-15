@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Intento3.Pages.Pagina1"
+             Title="Pagina1">
+    <Grid>
+        <ScrollView>
+            <VerticalStackLayout x:Name="TasksContainer"
+                                 Padding="20"
+                                 Spacing="10">
+
+                <StackLayout Orientation="Vertical" Spacing="2">
+                    <Label Text="TO DO 📋"
+                       FontAttributes="Bold"
+                       FontSize="27"
+                       HorizontalTextAlignment="Center"
+                       HorizontalOptions="Center"></Label>
+                    <Label Text="Establece tus tareas del día"
+                       FontAttributes="Italic"
+                       FontSize="20"
+                       HorizontalTextAlignment="Center"
+                       HorizontalOptions="Center"></Label>
+                </StackLayout>
+
+                <StackLayout Orientation="Horizontal" Spacing="10">
+                    <CheckBox CheckedChanged="task1CheckBox_CheckedChanged"/>
+                    <Label Text="Tomar un vaso de agua al despertar" VerticalOptions="Center"/>
+                </StackLayout>
+
+                <StackLayout Orientation="Horizontal" Spacing="10">
+                    <CheckBox CheckedChanged="task1CheckBox_CheckedChanged"/>
+                    <Label Text="Salir a caminar 5 minutos" VerticalOptions="Center"/>
+                </StackLayout>
+
+                <StackLayout Orientation="Horizontal" Spacing="10">
+                    <CheckBox CheckedChanged="task1CheckBox_CheckedChanged"/>
+                    <Label Text="Leer 2 páginas de un libro" VerticalOptions="Center"/>
+                </StackLayout>
+
+                <!--<Frame HorizontalOptions="Center" VerticalOptions="End" Margin="0, 0, 0, 0">
+                    <VerticalStackLayout HorizontalOptions="Center" VerticalOptions="Center">
+                        <Label Text="¿Sin ideas de tareas?"
+                           HorizontalTextAlignment="Center"
+                           FontSize="15"></Label>
+                        <Label Text="¡Dale un vistazo al ruletazo!"
+                           HorizontalTextAlignment="Center"
+                           FontSize="15"></Label>
+                        <Line></Line>
+                        <Line></Line>
+                        <Line></Line>
+                        <Line></Line>
+                        <Line></Line>
+                        <Button Text="Ir"
+                            x:Name="IrPage3"
+                            BackgroundColor="MediumPurple"
+                            TextColor="White"
+                            CornerRadius="5"
+                            FontAttributes="Bold"
+                            HorizontalOptions="Center"
+                            Clicked="IrPage3_Clicked"></Button>
+
+                    </VerticalStackLayout>
+                </Frame>-->
+                
+            </VerticalStackLayout>
+
+
+
+        </ScrollView>
+
+
+        <Button Text="+"
+                FontSize="30"
+                WidthRequest="60"
+                HeightRequest="60"
+                CornerRadius="30"
+                BackgroundColor="Purple"
+                TextColor="White"
+                FontAttributes="Bold"
+                HorizontalOptions="End"
+                VerticalOptions="Fill"
+                Margin="0, 260, 15, 0"
+                Clicked="OnAddTaskClicked_Clicked"/>
+    </Grid>
+</ContentPage>

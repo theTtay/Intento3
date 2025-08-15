@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Intento3.Pages.Pagina3"
+             Title="Pagina3">
+    <AbsoluteLayout>
+        <ScrollView AbsoluteLayout.LayoutFlags="All" AbsoluteLayout.LayoutBounds="0,0,1,1">
+            <VerticalStackLayout Spacing="15"
+                             Padding="20"
+                             HorizontalOptions="FillAndExpand"
+                             VerticalOptions="StartAndExpand">
+
+
+                <!--<Label Text="¡Bienvenido al Ruletazo! Aquí la diversión nunca para. Gira la ruleta y descubre una nueva actividad emocionante para añadir a tu día. ¿Te atreves a probar algo diferente?"
+                       FontSize="16"
+                       Margin="0,30,0,10"
+                       HorizontalTextAlignment="Center"
+                       TextColor="Gray"/>-->
+                <Label Text="Un par de consejos" FontSize="30" HorizontalOptions="Start" TextColor="Black" FontAttributes="Bold" FontFamily="Cambria"/>
+                <Label Text="¿No te alcanza el tiempo? ¿Tienes demasiado por hacer? ¿No sabes por donde empezar? La respuesta es ¡Organizarse! Para muchos esto es dificil, pero ten por seguro que un poco de organización arreglará tu día" FontSize="15" HorizontalOptions="Center" TextColor="Black"/>
+                <Line></Line>
+                <HorizontalStackLayout Spacing="5" Margin="7, 0, 0, 0">
+                    <Button Text="1.Planifica tus actividades"
+                        BackgroundColor="Purple"
+                        TextColor="White"
+                        CornerRadius="5"
+                        FontAttributes="Bold"
+                        HorizontalOptions="Center">
+                    </Button>
+                    <Button Text="2.Escoge tus prioridades"
+                        BackgroundColor="Purple"
+                        TextColor="White"
+                        CornerRadius="5"
+                        FontAttributes="Bold"
+                        HorizontalOptions="Center">
+                    </Button>
+                </HorizontalStackLayout>
+
+                <HorizontalStackLayout Spacing="5" Margin="7, 0, 0, 0">
+                    <Button Text="3. Establece horarios"
+                        BackgroundColor="DarkViolet"
+                        WidthRequest="190"
+                        TextColor="White"
+                        CornerRadius="5"
+                        FontAttributes="Bold"
+                        HorizontalOptions="Center">
+                        
+                    </Button>
+                    <Button Text="4. Sé disciplinado/a"
+                        BackgroundColor="DarkViolet"
+                        WidthRequest="190"
+                        TextColor="White"
+                        CornerRadius="5"
+                        FontAttributes="Bold"
+                        HorizontalOptions="Center">
+                        
+                    </Button>
+                </HorizontalStackLayout>
+
+                <HorizontalStackLayout Spacing="5" Margin="7, 0, 0, 0">
+                    <Button Text="5. Toma descansos"
+                        BackgroundColor="DeepPink"
+                        WidthRequest="190"
+                        TextColor="White"
+                        CornerRadius="5"
+                        FontAttributes="Bold"
+                        HorizontalOptions="Center">
+
+                    </Button>
+                    <Button Text="6. ¡Disfruta el proceso!"
+                        BackgroundColor="DeepPink"
+                        WidthRequest="190"
+                        TextColor="White"
+                        CornerRadius="5"
+                        FontAttributes="Bold"
+                        HorizontalOptions="Center">
+
+                    </Button>
+                </HorizontalStackLayout>
+
+                <Line></Line>
+                
+                <StackLayout HorizontalOptions="Center" BackgroundColor="LightGray" Padding="0">              
+                <Label Text="¡Gira la ruleta de tareas!" FontSize="25" HorizontalOptions="Center" TextColor="Black" FontAttributes="Bold" FontFamily="Cambria" Margin="5,20,0,5"/>
+                    <Label Text="¿Sin ideas de qué hacer hoy? Atrevete a darle clic a un ruletazo y descubre tu próxima gran idea. ¡Vamos!" FontSize="16" HorizontalTextAlignment="Start" HorizontalOptions="Center" TextColor="Black" FontFamily="Cambria"  Margin="20,0,20,10"/>
+                    <Line></Line>
+                    <Line></Line>
+                    <Line></Line>
+                    <Line></Line>
+                    <Line></Line>
+                    <Line></Line>
+                    <Line></Line>
+                    <Line></Line>
+                    <Line></Line>
+                    <Line></Line>
+                    <Line></Line>
+                    <Line></Line>
+                    <Line></Line>
+                    <Line></Line>
+                    <Line></Line>
+                    <Line></Line>
+                    <Line></Line>
+                    <Line></Line>
+                    <Line></Line>
+                    <Line></Line>
+                    <Line></Line>
+                    <Line></Line>
+                    <Line></Line>
+                    <Line></Line>
+
+                    <Grid HeightRequest="300" WidthRequest="300" HorizontalOptions="Center" VerticalOptions="Center">
+                    <Image x:Name="RouletteImage"
+                       Source="ruleta.png" Aspect="AspectFit"
+                       WidthRequest="300"
+                       HeightRequest="300"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center"
+                       Rotation="0"/>
+                    <Border Stroke="Gray"
+                        StrokeThickness="2"
+                        Background="Black"
+                        WidthRequest="20"
+                        HeightRequest="30"
+                        HorizontalOptions="Center"
+                        VerticalOptions="Start"
+                        Margin="0,-15,0,0" Rotation="0">
+                        <Border.StrokeShape>
+                            <PathGeometry Figures="M0,0 L20,0 L10,30 Z"/>
+                        </Border.StrokeShape>
+                    </Border>
+                </Grid>
+
+                <Label x:Name="SelectedOptionLabel" Text="Presiona 'Girar' para tu próxima tarea!" FontSize="17" HorizontalOptions="Center" TextColor="Black" FontFamily="Cambria" Margin="10,0,10,5"/>
+
+                <Button x:Name="SpinRouletteButton" Text="¡Girar!" Clicked="SpinRouletteButton_Clicked_1" BackgroundColor="DarkViolet" TextColor="White" CornerRadius="20" Padding="30,10" FontSize="18" HorizontalOptions="Center"/>
+                    <Line></Line>
+                    <Line></Line>
+                    <Line></Line>
+                    <Line></Line>
+                    <Line></Line>
+                    <Line></Line>
+                    <Line></Line>
+                    <Line></Line>
+                </StackLayout>
+            </VerticalStackLayout>
+        </ScrollView>
+    </AbsoluteLayout>
+</ContentPage>

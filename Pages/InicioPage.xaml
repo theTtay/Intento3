@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<TabbedPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:Intento3.Pages"
+             x:Class="Intento3.Pages.InicioPage"
+             Title="Dayli Habits"
+             SelectedTabColor="Violet"
+             UnselectedTabColor="Violet"
+             BarBackgroundColor="Purple"
+             BarTextColor="White">
+
+
+    <local:Pagina1 Title="ToDo" IconImageSource="icono1.png"/>
+
+    <local:Pagina2 Title="Metas" IconImageSource="icono2.png"/>
+
+    <local:Pagina3 Title="Tips" IconImageSource="icono4.png"/>
+
+    <local:Pagina4 Title="Perfil" IconImageSource="icono3.png"/>
+
+</TabbedPage>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Intento3.Pages.Pagina2"
+             Title="Pagina2">
+    <Grid RowDefinitions="*,Auto">
+        <ScrollView Grid.Row="0">
+            <VerticalStackLayout Padding="10" Spacing="10" x:Name="MetasContainer">
+                <Label Text="MIS METAS"
+                       FontAttributes="Bold"
+                       FontSize="27"
+                       HorizontalTextAlignment="Center"
+                       HorizontalOptions="Center"></Label>
+                <Label Text="¡Sueña grande, trabaja duro, hazlo realidad!"
+                       FontAttributes="Italic"
+                       FontSize="20"
+                       HorizontalTextAlignment="Center"
+                       HorizontalOptions="Center"></Label>
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <Button Text="+"
+                FontSize="30"
+                WidthRequest="60"
+                HeightRequest="60"
+                CornerRadius="30"
+                BackgroundColor="Purple"
+                TextColor="White"
+                FontAttributes="Bold"
+                HorizontalOptions="End"
+                Margin="0, 420, 15, 0"
+                Clicked="OnAddGoalClicked_Clicked" />
+    </Grid>
+
+</ContentPage>

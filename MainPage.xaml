@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Intento3.MainPage">
+
+    <ScrollView HorizontalOptions="Center">
+        <VerticalStackLayout
+            HorizontalOptions="Center"
+            VerticalOptions="Center" Spacing="-100">
+
+            <Label
+            Text="Welcome to"
+            FontSize="36"
+            FontFamily="Cambria"
+            HorizontalOptions="Center"
+            HorizontalTextAlignment="Center"/>
+
+            <Label
+                Text="Daily Habits"
+                HorizontalOptions="Center"
+                HorizontalTextAlignment="Center"
+                FontSize="42"
+                FontAttributes="Bold, Italic"
+                FontFamily="Cambria"/>
+
+
+            <Button
+            x:Name="CounterBtn"
+            BackgroundColor="MediumPurple"
+            FontAttributes="Bold"
+            FontSize="17"
+            Text="¡Start!"
+            Clicked="CounterBtn_Clicked"
+            WidthRequest="100"
+                HeightRequest="80"
+            Margin="0, 40, 10, 0"
+            HorizontalOptions="Center"
+                VerticalOptions="Center"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
